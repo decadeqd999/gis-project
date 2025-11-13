@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>地信班班级同学信息</title>
+<style>
+body {font-family:"微软雅黑", Arial, sans-serif; margin:0; background:#f5f7fa;}
+header {background:#2563eb; color:#fff; padding:14px 20px; font-size:20px; text-align:center;}
+.container{display:flex;}
+.sidebar{width:26%; background:#fff; border-right:1px solid #e5e7eb; padding:12px; height:100vh; overflow-y:auto;}
+.main{flex:1; padding:18px;}
+a{color:#2563eb; text-decoration:none;}
+a:hover{text-decoration:underline;}
+.block{background:#fff; padding:14px; margin-bottom:16px; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,.05);}
+.block img{
+  max-width:100%;
+  height:auto;
+  border-radius:8px;
+  margin:8px 0 12px;
+  display:block;
+}
+table{border-collapse:collapse; width:100%; background:#fafafa; font-size:14px;}
+th,td{border:1px solid #e5e7eb; padding:8px; text-align:left;}
+th{background:#f3f4f6;}
+@media (max-width: 900px){ .container{flex-direction:column;} .sidebar{height:auto;} }
+.small{color:#6b7280; font-size:12px;}
+</style>
+</head>
+<body>
+<header>地信班班级同学信息</header>
+<div class="container">
+  <div class="sidebar">
+    <h2 style="margin-top:0;">地区目录</h2>
+    <p><a href='#甘肃_兰州市_城关区'>甘肃 - 兰州市 - 城关区</a></p>
+    <p><a href='#福建_福州市_鼓楼区'>福建 - 福州市 - 鼓楼区</a></p>
+    <p><a href='#广西_南宁市_青秀区'>广西 - 南宁市 - 青秀区</a></p>
+    <p><a href='#甘肃_兰州市_七里河区'>甘肃 - 兰州市 - 七里河区</a></p>
+    <p><a href='#福建_福州市_台江区'>福建 - 福州市 - 台江区</a></p>
+    <p><a href='#广西_南宁市_西乡塘区'>广西 - 南宁市 - 西乡塘区</a></p>
+    <p><a href='#甘肃_天水市_秦州区'>甘肃 - 天水市 - 秦州区</a></p>
+    <p><a href='#福建_厦门市_思明区'>福建 - 厦门市 - 思明区</a></p>
+    <p><a href='#广西_柳州市_城中区'>广西 - 柳州市 - 城中区</a></p>
+    <p><a href='#甘肃_天水市_麦积区'>甘肃 - 天水市 - 麦积区</a></p>
+    <p><a href='#福建_厦门市_湖里区'>福建 - 厦门市 - 湖里区</a></p>
+    <p><a href='#广西_柳州市_鱼峰区'>广西 - 柳州市 - 鱼峰区</a></p>
+  </div>
+
+  <div class="main">
+    <div class='block' id='甘肃_兰州市_城关区'>
+      <h3>甘肃 - 兰州市 - 城关区</h3>
+      <img src='images/白塔山公园.jpg' alt='城关区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>杨鸿涛</td></tr>
+        <tr><td>郭畅</td></tr>
+        <tr><td>黄佳怡</td></tr>
+        <tr><td>吴海浩</td></tr>
+        <tr><td>刘祥昊</td></tr>
+        <tr><td>陈强</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='福建_福州市_鼓楼区'>
+      <h3>福建 - 福州市 - 鼓楼区</h3>
+      <img src='images/三坊七巷.jpg' alt='鼓楼区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>兰丞纬</td></tr>
+        <tr><td>林婧萱</td></tr>
+        <tr><td>曾秋洁</td></tr>
+        <tr><td>余蕾</td></tr>
+        <tr><td>郭陈雨乐</td></tr>
+        <tr><td>衡菁</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='广西_南宁市_青秀区'>
+      <h3>广西 - 南宁市 - 青秀区</h3>
+      <img src='images/青秀山风景区.jpg' alt='青秀区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>丁心园</td></tr>
+        <tr><td>吴杰宸</td></tr>
+        <tr><td>徐凌灏</td></tr>
+        <tr><td>魏立秀</td></tr>
+        <tr><td>杨飞鹏</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='甘肃_兰州市_七里河区'>
+      <h3>甘肃 - 兰州市 - 七里河区</h3>
+      <img src='images/黄河母亲雕塑.jpg' alt='七里河区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>蔡双宜</td></tr>
+        <tr><td>徐润钰</td></tr>
+        <tr><td>陈正恩</td></tr>
+        <tr><td>郑芷垚</td></tr>
+        <tr><td>洪捷威</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='福建_福州市_台江区'>
+      <h3>福建 - 福州市 - 台江区</h3>
+      <img src='images/上下杭历史街区.jpg' alt='台江区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>李逸涵</td></tr>
+        <tr><td>张禾雨贝</td></tr>
+        <tr><td>陈佳炜</td></tr>
+        <tr><td>胡源鑫</td></tr>
+        <tr><td>陈嘉瑜</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='广西_南宁市_西乡塘区'>
+      <h3>广西 - 南宁市 - 西乡塘区</h3>
+      <img src='images/南宁动物园.jpg' alt='西乡塘区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>王兴瀚</td></tr>
+        <tr><td>欧栎芳</td></tr>
+        <tr><td>张佳音</td></tr>
+        <tr><td>李展文</td></tr>
+        <tr><td>刘俊宏</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='甘肃_天水市_秦州区'>
+      <h3>甘肃 - 天水市 - 秦州区</h3>
+      <img src='images/伏羲庙.jpg' alt='秦州区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>郑育晗</td></tr>
+        <tr><td>黄翊宸</td></tr>
+        <tr><td>蓝书恒</td></tr>
+        <tr><td>刘治凡</td></tr>
+        <tr><td>苏添毅</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='福建_厦门市_思明区'>
+      <h3>福建 - 厦门市 - 思明区</h3>
+      <img src='images/鼓浪屿.jpg' alt='思明区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>柏颗欣</td></tr>
+        <tr><td>蔡雨舟</td></tr>
+        <tr><td>武伊妮</td></tr>
+        <tr><td>刘逍</td></tr>
+        <tr><td>傅晨熠</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='广西_柳州市_城中区'>
+      <h3>广西 - 柳州市 - 城中区</h3>
+      <img src='images/柳州博物馆.jpg' alt='城中区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>林子岩</td></tr>
+        <tr><td>陈家骏</td></tr>
+        <tr><td>杨海桢</td></tr>
+        <tr><td>方韵烨</td></tr>
+        <tr><td>苏佳琪</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='甘肃_天水市_麦积区'>
+      <h3>甘肃 - 天水市 - 麦积区</h3>
+      <img src='images/麦积山石窟.jpg' alt='麦积区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>赖凌锋</td></tr>
+        <tr><td>陈志雄</td></tr>
+        <tr><td>周语君</td></tr>
+        <tr><td>李岩煌</td></tr>
+        <tr><td>黄文德</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='福建_厦门市_湖里区'>
+      <h3>福建 - 厦门市 - 湖里区</h3>
+      <img src='images/五缘湾湿地公园.jpg' alt='湖里区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>陈彤</td></tr>
+        <tr><td>范俊豪</td></tr>
+        <tr><td>郑炼如</td></tr>
+        <tr><td>薛静姝</td></tr>
+        <tr><td>麦丁丁</td></tr>
+      </table>
+    </div>
+
+    <div class='block' id='广西_柳州市_鱼峰区'>
+      <h3>广西 - 柳州市 - 鱼峰区</h3>
+      <img src='images/鱼峰山公园.jpg' alt='鱼峰区风景'>
+      <table>
+        <tr><th>姓名</th></tr>
+        <tr><td>张蕾</td></tr>
+        <tr><td>文靖淇</td></tr>
+        <tr><td>叶鑫</td></tr>
+        <tr><td>李芯颖</td></tr>
+        <tr><td>黄煜君</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</body>
+</html>
